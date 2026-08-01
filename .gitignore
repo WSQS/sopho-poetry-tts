@@ -29,6 +29,11 @@ models/
 data/audio/
 data/*/audio/
 
+# Launch scripts with machine-specific paths (kept local)
+*.bat
+*.ps1
+archive_misc/run_*.sh
+
 # IDE / OS
 .idea/
 .vscode/
