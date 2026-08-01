@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+venv_*/
+env/
+
+# Training artifacts (large files, never commit)
+checkpoints/
+output/
+logs/
+wandb/
+*.wandb
+
+# Model weights & data (hosted on HuggingFace, not in git)
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npz
+models/
+data/audio/
+data/*/audio/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
