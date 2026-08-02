@@ -66,3 +66,7 @@ weights are hosted on HuggingFace (`<user>/sopho-poetry-tts`, public, versioned
 by tag — links TBD); training data lives in a separate data repository (TBD).
 
 > **Active research** — not a stable product; scripts evolve with experiments.
+
+## License
+
+[MIT](LICENSE).
