@@ -30,16 +30,18 @@ poems (text)
 ## Repository layout
 
 ```
-scripts/
-├── mas.py, nar_train_align.py    # MAS alignment + training (active)
-├── export_m3v6_onnx.py           # checkpoint → ONNX
-├── fp16_m3v6_onnx.py             # fp16 quantization
-├── package_m3v6_deploy.py        # deploy artifact packaging
-├── eval_*.py                     # CER evaluation via FunASR
-├── m3_*.py                       # CosyVoice data generation / feature prep
-├── diag_*.py                     # diagnostics (e.g. 0027 repetition analysis)
-└── archive/                      # historical / superseded scripts (reference only)
+PIPELINE.md              # ← start here: the 10-stage active pipeline
+KNOWN_ISSUES.md
+scripts/                 # 17 load-bearing scripts (import-closure verified)
+data/                    # text manifests + norm stats (heavy artifacts untracked)
+docs/
+├── NAR_INTERFACE_SPEC.md   # app-facing engine contract
+└── history/                # experiment log (v3→v10, M1–M3) + phase specs
 ```
+
+See [`PIPELINE.md`](PIPELINE.md) for the stage-by-stage script map. Superseded
+experiments and one-off diagnostics are not kept in the tree — they live in git
+history.
 
 ## Current status
 
