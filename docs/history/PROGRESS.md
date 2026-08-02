@@ -967,9 +967,8 @@ n_mels=80, fmin=80, fmax=7600
 | [ADR-0007](../../docs/decisions/ADR-0007-on-device-nar-tts-paddlespeech.md) | PaddleSpeech 生产方案 |
 | [ADR-0008](../../docs/decisions/ADR-0008-fs2-from-scratch-generalization-ceiling.md) | 从零训练 FS2 泛化失败 |
 | [ADR-0009](../../docs/decisions/ADR-0009-mas-duration-learning.md) | MAS duration learning |
-| [KNOWN_ISSUES.md](KNOWN_ISSUES.md) | 已知问题与修复记录 |
-| [NAR_INTERFACE_SPEC.md](NAR_INTERFACE_SPEC.md) | NAR 接口规范 |
+| [KNOWN_ISSUES.md](../../KNOWN_ISSUES.md) | 已知问题与修复记录 |
+| [NAR_INTERFACE_SPEC.md](../NAR_INTERFACE_SPEC.md) | NAR 接口规范 |
 | `scripts/mas.py` | MAS DP 算法 + AlignmentModule |
 | `scripts/eval_mas_alignment.py` | M1: MAS 对齐质量验证 |
 | `scripts/nar_train_align.py` | M2: MAS 联合训练 |
-| `scripts/eval_v10.py` | v10 CER 评估 |

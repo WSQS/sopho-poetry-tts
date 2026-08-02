@@ -1,0 +1,20 @@
+# Runtime dependencies for the training / export / evaluation pipeline.
+#
+# CosyVoice3 teacher generation (scripts/m3_gen_cosyvoice.py) additionally
+# requires the external CosyVoice repository and its own venv — it is NOT
+# pip-installable from here. See rtx_setup/ for that environment.
+
+numpy<2
+torch>=2.0
+torchaudio>=2.0
+
+onnx>=1.15
+onnxruntime>=1.18
+onnxconverter-common>=1.14   # fp16 quantization (fp16_m3v6_onnx.py)
+
+soundfile>=0.12
+librosa>=0.10                # mel extraction (m3_phase0_assess.extract_mel)
+pyworld>=0.3                 # f0 extraction
+pypinyin>=0.50               # G2P (268-phone PaddleSpeech vocab)
+funasr>=1.0                  # ASR-based CER evaluation
+wandb                        # training run logging

@@ -45,9 +45,11 @@ history.
 
 ## Current status
 
-**Latest model: m3v6** — holdout CER 21.0% (first to beat production v9's 21.5%
-at zero external duration labels), reaching the CosyVoice direct-read floor
-(~18–20%).
+**Latest model: m3v6.** The fp32 checkpoint reaches holdout CER 21.0% — the
+first zero-external-duration model to beat production v9 (21.5%), approaching
+the CosyVoice direct-read floor (~18–20%). The **shipped fp16** artifact is
+20.3% train / 21.9% holdout: a clear win over v9 on train (24.0%), and within
+noise of v9 on holdout.
 
 | metric        | m3v6 (fp16) | fp32 baseline | production v9 |
 |---------------|-------------|---------------|---------------|
@@ -60,8 +62,7 @@ Deploy artifact: 50.3 MB (FS2 17.9 MB fp16 + HiFi-GAN 32.4 MB fp16).
 
 This repo was split out of the SuFei app repo (`tools/tts-training/`). The app
 consumes the deploy artifacts; it does not depend on the training code. Model
-weights and training data are hosted on HuggingFace (links TBD).
+weights are hosted on HuggingFace (`<user>/sopho-poetry-tts`, public, versioned
+by tag — links TBD); training data lives in a separate data repository (TBD).
 
-## Status
-
-Active research. Not a stable product — scripts evolve with experiments.
+> **Active research** — not a stable product; scripts evolve with experiments.
